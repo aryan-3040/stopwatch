@@ -1,0 +1,40 @@
+.stopwatch {
+  width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  background-color:lightblue; /* Light Blue */
+  border: 2px solid slateblue; /* Slate Blue border */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+#time {
+  font-size: 50px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: darkslategray; /* Dark Slate Gray */
+  font-weight: bold;
+}
+
+button {
+  padding: 15px 35px;
+  font-size: 20px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  background-color: slateblue; /* Slate Blue */
+  color: white;
+  margin: 10px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: Medium Purple; /*  */
+  color: #fff;
+}
+
+body {
+  background: linear-gradient(to right, #e0ffff, #afeeee); /* Light Cyan to Pale Turquoise */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
